@@ -1,27 +1,31 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>GEX / VEX Daily Read</title><style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#16191d;--mute:#5d6570;--line:#e3e6ea;--up:#13795b;--up-bg:#e3f4ed;--warn:#a15c00;--warn-bg:#fdf0dc;
---down:#b3261e;--down-bg:#fbe7e5;--flat:#3d5a80;--flat-bg:#e7edf5;--accent:#2b59c3}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#171b21;--ink:#e8eaed;--mute:#9aa3ad;--line:#2a3038;--up:#4cc79a;--up-bg:#12322a;
---warn:#f0b35a;--warn-bg:#3a2a10;--down:#f08a80;--down-bg:#3d1a17;--flat:#9ab6dc;--flat-bg:#1c2633;--accent:#7ea2ff}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.5rem;margin:0 0 4px}h2{font-size:1.05rem;margin:0 0 12px}
-.sub{color:var(--mute);font-size:.9rem;margin:0 0 20px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 16px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:640px){.grid{grid-template-columns:1fr}}
-.badge{display:inline-block;font-weight:700;font-size:1.35rem;padding:6px 14px;border-radius:10px;margin:4px 0 10px}
-.up{color:var(--up);background:var(--up-bg)}.warn{color:var(--warn);background:var(--warn-bg)}.down{color:var(--down);background:var(--down-bg)}
-.flat{color:var(--flat);background:var(--flat-bg)}.mute{color:var(--mute)}.small{font-size:.85rem}
-.meter{display:flex;align-items:center;gap:10px;margin:6px 0}.meter b{width:42px;font-size:.85rem}.bar{position:relative;flex:1;height:8px;border-radius:4px;
-background:linear-gradient(90deg,var(--down-bg),var(--line) 50%,var(--up-bg))}.bar i{position:absolute;top:-4px;width:4px;height:16px;border-radius:2px;
-background:var(--ink);transform:translateX(-2px)}.meter span{width:46px;text-align:right;font-variant-numeric:tabular-nums;font-size:.85rem}
-table{width:100%;border-collapse:collapse;font-size:.88rem}th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}
-th{color:var(--mute);font-weight:600}td.n{text-align:right;font-variant-numeric:tabular-nums}.tw{overflow-x:auto}
-.pill{font-size:.78rem;font-weight:600;padding:2px 8px;border-radius:999px}.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
-font-weight:600;padding:10px 16px;border-radius:10px}footer{color:var(--mute);font-size:.8rem;margin-top:20px}
+<meta name="robots" content="noindex,nofollow"><title>GEX / VEX Daily Read</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0A0F1A;--panel:#0F172A;--line:#1E293B;--ink:#E2E8F0;--mute:#94A3B8;--dim:#1E293B;--up:#22C55E;--down:#EF4444;--warn:#F59E0B;
+--flat:#60A5FA;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--head:"Space Grotesk",system-ui,sans-serif}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--head)}
+main{max-width:880px;margin:0 auto;padding:20px 16px 40px}a{color:var(--up)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:6px 0 18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+header img{height:38px;display:block}.live{font:12px var(--mono);color:var(--mute);display:flex;align-items:center;gap:8px}
+.live i{width:8px;height:8px;background:var(--up);display:inline-block;animation:p 2s infinite}@keyframes p{50%{opacity:.25}}
+h1{font-size:1.15rem;letter-spacing:.02em;margin:0 0 2px}.sub{color:var(--mute);font-size:.85rem;margin:0 0 18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:18px 20px;margin:0 0 14px}
+h2{font:600 .78rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 12px}h2 b{color:var(--up);font-weight:600;margin-right:8px}
+.badge{display:inline-block;font:700 1.25rem var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;margin:2px 0 12px;
+border-left:6px solid currentColor;background:rgba(255,255,255,.03)}
+.up{color:var(--up)}.warn{color:var(--warn)}.down{color:var(--down)}.flat{color:var(--flat)}.mute{color:var(--mute)}.small{font-size:.82rem}
+.meter{display:grid;grid-template-columns:44px 1fr 52px;align-items:center;gap:10px;margin:7px 0;font:12px var(--mono)}
+.seg{display:grid;grid-template-columns:repeat(20,1fr);gap:3px}.seg s{height:12px;background:var(--dim);text-decoration:none}
+.seg s.u{background:var(--up)}.seg s.d{background:var(--down)}.seg s.mid{box-shadow:inset 0 0 0 1px var(--mute)}.meter span{text-align:right}
+table{width:100%;border-collapse:collapse;font-size:.84rem}th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font:600 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}td.n{text-align:right;font-family:var(--mono)}.tw{overflow-x:auto}
+.pill{font:700 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border:1px solid currentColor}
+ul.small{padding-left:18px;margin:0 0 12px}.btn{display:inline-block;background:var(--up);color:#05210F;text-decoration:none;font:700 .85rem var(--mono);
+letter-spacing:.06em;text-transform:uppercase;padding:11px 18px;border-radius:2px}footer{color:var(--mute);font-size:.76rem;margin-top:18px;line-height:1.5}
 </style></head><body><main>
-<h1>GEX / VEX Daily Read</h1><p class="sub">Updated 2026-11-28 21:13 ET. Readings derived from Skylit GEX and VEX data.</p>
-<div class="card"><h2>7-day outlook from the GEX / VEX map</h2><div class="badge warn">Caution</div><p>The nodes sit around the price after a 2%+ pullback. In history the put side was hit about 3x more often than usual.</p><div class="meter"><b>GEX</b><div class="bar"><i style="left:55.5%"></i></div><span>+0.11</span></div><div class="meter"><b>VEX</b><div class="bar"><i style="left:63.0%"></i></div><span>+0.26</span></div><p class="small mute">Lean of the biggest 20% of 7-30 day nodes: +1 = all above the price, -1 = all below. Puts-only at +0.30. Read 2026-11-27 at 15:50 ET (close read, for the next 7-day entry); SPX 7,297.</p></div><div class="card"><h2>0DTE noon side (from the board rolls)</h2><div class="badge flat">Comes at 12:00 ET</div><p class="small mute">Puts only when the boards are rolling up, calls only when rolling down, otherwise both sides.</p></div><div class="card"><h2>Forward record: 7-day reads</h2><p class="mute">Starts 2026-11-30. Each close read is scored when its 7-day trade expires.</p></div><div class="card"><h2>Forward record: 0DTE</h2><p class="mute">Starts 2026-11-30.</p></div>
-<div class="card"><h2>Where this comes from</h2><p>Every reading here is derived from <a href="https://skylit.ai">Skylit</a>'s GEX (gamma) and VEX (vanna)
+<header><img src="logo.svg" alt="R2Q2.com"><div class="live"><i></i>UPDATED 2026-11-28 21:39 ET</div></header>
+<h1>GEX / VEX Daily Read</h1><p class="sub">Readings derived from Skylit GEX and VEX data. Research, not advice.</p>
+<div class="card"><h2><b>01</b>7-day outlook · GEX / VEX map</h2><div class="badge warn">Caution</div><p>The nodes sit around the price after a 2%+ pullback. In history the put side was hit about 3x more often than usual.</p><div class="meter"><b>GEX</b><div class="seg"><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class="mid"></s><s class="u"></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s></div><span>+0.11</span></div><div class="meter"><b>VEX</b><div class="seg"><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class="mid"></s><s class="u"></s><s class="u"></s><s class="u"></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s><s class=""></s></div><span>+0.26</span></div><p class="small mute">Lean of the biggest 20% of 7-30 day nodes: +1 = all above the price, -1 = all below. Puts-only at +0.30. Read 2026-11-27 at 15:50 ET (close read, for the next 7-day entry); SPX 7,297.</p></div><div class="card"><h2><b>02</b>0DTE noon side · board rolls</h2><div class="badge flat">Comes at 12:00 ET</div><p class="small mute">Puts only when the boards are rolling up, calls only when rolling down, otherwise both sides.</p></div><div class="card"><h2><b>03</b>Forward record · 7-day reads</h2><p class="mute">Starts 2026-11-30. Each close read is scored when its 7-day trade expires.</p></div><div class="card"><h2><b>04</b>Forward record · 0DTE</h2><p class="mute">Starts 2026-11-30.</p></div>
+<div class="card"><h2><b>05</b>Where this comes from</h2><p>Every reading here is derived from <a href="https://skylit.ai">Skylit</a>'s GEX (gamma) and VEX (vanna)
 heat maps and board history. No Skylit data is shown, only our own reading of it.</p><a class="btn" href="https://skylit.ai">Get Skylit</a></div>
 <footer>Research and education only, not investment advice. The history quoted above is a backtest; the forward record is the real test.
 Options involve risk and are not suitable for every investor.</footer></main></body></html>
