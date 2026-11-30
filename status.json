@@ -1,6 +1,6 @@
 {
- "updated_et": "2026-11-29 22:09",
- "today": "2026-11-29",
+ "updated_et": "2026-11-30 08:41",
+ "today": "2026-11-30",
  "latest": {
   "date": "2026-11-27",
   "board_et": "15:50",
@@ -12,5 +12,167 @@
  },
  "week_record": [],
  "zero_dte": [],
- "zero_today": null
+ "zero_today": null,
+ "past": [
+  {
+   "date": "2026-11-27",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": 0.11,
+   "vex": 0.26,
+   "spot": 7297.49
+  },
+  {
+   "date": "2026-11-27",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": 0.07,
+   "vex": 0.18,
+   "spot": 7216.96
+  },
+  {
+   "date": "2026-11-25",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": 0.03,
+   "vex": 0.19,
+   "spot": 7179.94
+  },
+  {
+   "date": "2026-11-25",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": -0.22,
+   "vex": -0.2,
+   "spot": 7049.63
+  },
+  {
+   "date": "2026-11-24",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": -0.03,
+   "vex": -0.07,
+   "spot": 7195.38
+  },
+  {
+   "date": "2026-11-24",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": -0.08,
+   "vex": 0.1,
+   "spot": 7213.28
+  },
+  {
+   "date": "2026-11-23",
+   "time": "15:50",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.39,
+   "vex": 0.63,
+   "spot": 7258.7
+  },
+  {
+   "date": "2026-11-23",
+   "time": "10:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.34,
+   "vex": 0.62,
+   "spot": 7227.31
+  },
+  {
+   "date": "2026-11-20",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": 0.19,
+   "vex": 0.21,
+   "spot": 6954.9
+  },
+  {
+   "date": "2026-11-20",
+   "time": "10:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.19,
+   "vex": 0.3,
+   "spot": 7190.8
+  },
+  {
+   "date": "2026-11-19",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": 0.25,
+   "vex": 0.26,
+   "spot": 7187.21
+  },
+  {
+   "date": "2026-11-19",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": 0.05,
+   "vex": 0.06,
+   "spot": 7378.91
+  },
+  {
+   "date": "2026-11-18",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": 0.17,
+   "vex": 0.25,
+   "spot": 7323.87
+  },
+  {
+   "date": "2026-11-18",
+   "time": "10:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.03,
+   "vex": 0.35,
+   "spot": 7355.16
+  },
+  {
+   "date": "2026-11-17",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": 0.1,
+   "vex": 0.2,
+   "spot": 7325.24
+  },
+  {
+   "date": "2026-11-17",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": -0.11,
+   "vex": 0.13,
+   "spot": 7412.45
+  },
+  {
+   "date": "2026-11-16",
+   "time": "15:50",
+   "reading": "CAUTION",
+   "gex": -0.12,
+   "vex": 0.06,
+   "spot": 7410.61
+  },
+  {
+   "date": "2026-11-16",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": 0.03,
+   "vex": -0.03,
+   "spot": 7483.21
+  },
+  {
+   "date": "2026-11-13",
+   "time": "15:50",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.13,
+   "vex": 0.35,
+   "spot": 7555.07
+  },
+  {
+   "date": "2026-11-13",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": 0.27,
+   "vex": 0.29,
+   "spot": 7563.23
+  }
+ ]
 }
