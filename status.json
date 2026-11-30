@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-11-30 16:31",
+ "updated_et": "2026-11-30 18:07",
  "today": "2026-11-30",
  "latest": {
   "date": "2026-11-30",
@@ -25,8 +25,36 @@
    "call": "pending"
   }
  ],
- "zero_dte": [],
- "zero_today": null,
+ "zero_dte": [
+  {
+   "date": "2026-11-30",
+   "mode": "both",
+   "B": 629.0,
+   "A": 431.0,
+   "B_sides": [
+    "put",
+    "call"
+   ],
+   "A_sides": [
+    "put",
+    "call"
+   ]
+  }
+ ],
+ "zero_today": {
+  "date": "2026-11-30",
+  "mode": "both",
+  "B": 629.0,
+  "A": 431.0,
+  "B_sides": [
+   "put",
+   "call"
+  ],
+  "A_sides": [
+   "put",
+   "call"
+  ]
+ },
  "past": [
   {
    "date": "2026-11-30",
@@ -35,6 +63,14 @@
    "gex": 0.44,
    "vex": 0.67,
    "spot": 7353.74
+  },
+  {
+   "date": "2026-11-30",
+   "time": "12:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.4,
+   "vex": 0.66,
+   "spot": 7334.75
   },
   {
    "date": "2026-11-30",
@@ -54,6 +90,14 @@
   },
   {
    "date": "2026-11-27",
+   "time": "12:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.15,
+   "vex": 0.34,
+   "spot": 7279.7
+  },
+  {
+   "date": "2026-11-27",
    "time": "10:00",
    "reading": "CAUTION",
    "gex": 0.07,
@@ -67,6 +111,14 @@
    "gex": 0.03,
    "vex": 0.19,
    "spot": 7179.94
+  },
+  {
+   "date": "2026-11-25",
+   "time": "12:00",
+   "reading": "CAUTION",
+   "gex": -0.21,
+   "vex": 0.01,
+   "spot": 7031.29
   },
   {
    "date": "2026-11-25",
@@ -86,6 +138,14 @@
   },
   {
    "date": "2026-11-24",
+   "time": "12:00",
+   "reading": "CAUTION",
+   "gex": -0.04,
+   "vex": -0.01,
+   "spot": 7156.54
+  },
+  {
+   "date": "2026-11-24",
    "time": "10:00",
    "reading": "CAUTION",
    "gex": -0.08,
@@ -99,6 +159,14 @@
    "gex": 0.39,
    "vex": 0.63,
    "spot": 7258.7
+  },
+  {
+   "date": "2026-11-23",
+   "time": "12:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.27,
+   "vex": 0.55,
+   "spot": 7252.22
   },
   {
    "date": "2026-11-23",
@@ -118,6 +186,14 @@
   },
   {
    "date": "2026-11-20",
+   "time": "12:00",
+   "reading": "CAUTION",
+   "gex": -0.04,
+   "vex": 0.25,
+   "spot": 7056.68
+  },
+  {
+   "date": "2026-11-20",
    "time": "10:00",
    "reading": "PUTS-ONLY WEEK",
    "gex": 0.19,
@@ -131,6 +207,14 @@
    "gex": 0.25,
    "vex": 0.26,
    "spot": 7187.21
+  },
+  {
+   "date": "2026-11-19",
+   "time": "12:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.38,
+   "vex": 0.36,
+   "spot": 7253.79
   },
   {
    "date": "2026-11-19",
@@ -150,6 +234,14 @@
   },
   {
    "date": "2026-11-18",
+   "time": "12:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.15,
+   "vex": 0.38,
+   "spot": 7311.05
+  },
+  {
+   "date": "2026-11-18",
    "time": "10:00",
    "reading": "PUTS-ONLY WEEK",
    "gex": 0.03,
@@ -166,6 +258,14 @@
   },
   {
    "date": "2026-11-17",
+   "time": "12:00",
+   "reading": "CAUTION",
+   "gex": 0.16,
+   "vex": 0.29,
+   "spot": 7328.11
+  },
+  {
+   "date": "2026-11-17",
    "time": "10:00",
    "reading": "CAUTION",
    "gex": -0.11,
@@ -179,6 +279,14 @@
    "gex": -0.12,
    "vex": 0.06,
    "spot": 7410.61
+  },
+  {
+   "date": "2026-11-16",
+   "time": "12:00",
+   "reading": "CAUTION",
+   "gex": -0.03,
+   "vex": 0.01,
+   "spot": 7472.8
   },
   {
    "date": "2026-11-16",
