@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-02 16:30",
+ "updated_et": "2026-12-02 18:38",
  "today": "2026-12-02",
  "latest": {
   "date": "2026-12-02",
@@ -78,9 +78,36 @@
     "put",
     "call"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "mode": "both",
+   "B": 530.0,
+   "A": -20.0,
+   "B_sides": [
+    "put",
+    "call"
+   ],
+   "A_sides": [
+    "put",
+    "call"
+   ]
   }
  ],
- "zero_today": null,
+ "zero_today": {
+  "date": "2026-12-02",
+  "mode": "both",
+  "B": 530.0,
+  "A": -20.0,
+  "B_sides": [
+   "put",
+   "call"
+  ],
+  "A_sides": [
+   "put",
+   "call"
+  ]
+ },
  "past": [
   {
    "date": "2026-12-02",
