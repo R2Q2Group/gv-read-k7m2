@@ -1,13 +1,13 @@
 {
- "updated_et": "2026-12-03 12:00",
+ "updated_et": "2026-12-03 12:02",
  "today": "2026-12-03",
  "latest": {
   "date": "2026-12-03",
-  "board_et": "10:00",
-  "spot": "7371.47",
+  "board_et": "12:00",
+  "spot": "7405.37",
   "gex_dir": "0.3",
-  "vex_dir": "0.39",
-  "off_high": "-0.0413",
+  "vex_dir": "0.48",
+  "off_high": "-0.0369",
   "reading": "PUTS-ONLY WEEK"
  },
  "week_record": [
@@ -121,6 +121,14 @@
   "A_sides": []
  },
  "past": [
+  {
+   "date": "2026-12-03",
+   "time": "12:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.3,
+   "vex": 0.48,
+   "spot": 7405.37
+  },
   {
    "date": "2026-12-03",
    "time": "10:00",
