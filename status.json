@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-04 12:02",
+ "updated_et": "2026-12-04 12:03",
  "today": "2026-12-04",
  "latest": {
   "date": "2026-12-04",
@@ -132,9 +132,12 @@
    "mode": "both",
    "B": null,
    "A": null,
-   "B_credit": null,
+   "B_credit": 7.03,
    "A_credit": null,
-   "B_sides": [],
+   "B_sides": [
+    "put",
+    "call"
+   ],
    "A_sides": []
   }
  ],
@@ -143,9 +146,12 @@
   "mode": "both",
   "B": null,
   "A": null,
-  "B_credit": null,
+  "B_credit": 7.03,
   "A_credit": null,
-  "B_sides": [],
+  "B_sides": [
+   "put",
+   "call"
+  ],
   "A_sides": []
  },
  "past": [
