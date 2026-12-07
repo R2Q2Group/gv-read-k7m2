@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-07 15:54",
+ "updated_et": "2026-12-07 16:10",
  "today": "2026-12-07",
  "latest": {
   "date": "2026-12-07",
@@ -84,7 +84,7 @@
    "spot": 7219.6,
    "expiry": "2026-12-15",
    "settle": null,
-   "put_line": 6922,
+   "put_line": 6921,
    "call_line": 7476,
    "put": "pending",
    "call": "pending"
@@ -172,8 +172,8 @@
   {
    "date": "2026-12-07",
    "mode": "calls only",
-   "B": null,
-   "A": null,
+   "B": 342.0,
+   "A": 397.0,
    "B_credit": 3.42,
    "A_credit": 3.97,
    "B_sides": [
@@ -188,8 +188,8 @@
  "zero_today": {
   "date": "2026-12-07",
   "mode": "calls only",
-  "B": null,
-  "A": null,
+  "B": 342.0,
+  "A": 397.0,
   "B_credit": 3.42,
   "A_credit": 3.97,
   "B_sides": [
