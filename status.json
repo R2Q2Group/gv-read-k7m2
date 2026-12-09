@@ -1,6 +1,6 @@
 {
- "updated_et": "2026-12-08 16:30",
- "today": "2026-12-08",
+ "updated_et": "2026-12-09 07:13",
+ "today": "2026-12-09",
  "latest": {
   "date": "2026-12-08",
   "board_et": "15:50",
@@ -213,21 +213,7 @@
    ]
   }
  ],
- "zero_today": {
-  "date": "2026-12-08",
-  "mode": "calls only",
-  "B": 57.0,
-  "A": 299.0,
-  "B_credit": 2.35,
-  "A_credit": 2.99,
-  "B_sides": [
-   "call"
-  ],
-  "A_sides": [
-   "put",
-   "call"
-  ]
- },
+ "zero_today": null,
  "past": [
   {
    "date": "2026-12-08",
