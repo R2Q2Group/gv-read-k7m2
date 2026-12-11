@@ -1,6 +1,6 @@
 {
- "updated_et": "2026-12-10 16:30",
- "today": "2026-12-10",
+ "updated_et": "2026-12-11 08:35",
+ "today": "2026-12-11",
  "latest": {
   "date": "2026-12-10",
   "board_et": "15:50",
@@ -263,18 +263,8 @@
    ]
   }
  ],
- "zero_today": {
-  "date": "2026-12-10",
-  "mode": "calls only",
-  "B": null,
-  "A": 312.0,
-  "B_credit": null,
-  "A_credit": 3.12,
-  "B_sides": [],
-  "A_sides": [
-   "call"
-  ]
- },
+ "zero_today": null,
+ "next_noon": "2026-12-11 12:00:00-05:00",
  "past": [
   {
    "date": "2026-12-10",
