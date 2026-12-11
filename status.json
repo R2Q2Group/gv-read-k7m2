@@ -1,13 +1,13 @@
 {
- "updated_et": "2026-12-11 08:35",
+ "updated_et": "2026-12-11 10:03",
  "today": "2026-12-11",
  "latest": {
-  "date": "2026-12-10",
-  "board_et": "15:50",
-  "spot": "7063.62",
-  "gex_dir": "0.47",
-  "vex_dir": "0.59",
-  "off_high": "-0.0728",
+  "date": "2026-12-11",
+  "board_et": "10:00",
+  "spot": "7032.54",
+  "gex_dir": "0.5",
+  "vex_dir": "0.67",
+  "off_high": "-0.0737",
   "reading": "PUTS-ONLY WEEK"
  },
  "week_record": [
@@ -57,11 +57,11 @@
    "vex": 0.47,
    "spot": 7396.25,
    "expiry": "2026-12-11",
-   "settle": null,
+   "settle": 7038.01,
    "put_line": 7155,
    "call_line": 7604,
-   "put": "pending",
-   "call": "pending"
+   "put": "hit",
+   "call": "held"
   },
   {
    "date": "2026-12-04",
@@ -266,6 +266,14 @@
  "zero_today": null,
  "next_noon": "2026-12-11 12:00:00-05:00",
  "past": [
+  {
+   "date": "2026-12-11",
+   "time": "10:00",
+   "reading": "PUTS-ONLY WEEK",
+   "gex": 0.5,
+   "vex": 0.67,
+   "spot": 7032.54
+  },
   {
    "date": "2026-12-10",
    "time": "15:50",
@@ -481,30 +489,6 @@
    "gex": 0.3,
    "vex": 0.51,
    "spot": 7325.17
-  },
-  {
-   "date": "2026-11-27",
-   "time": "15:50",
-   "reading": "CAUTION",
-   "gex": 0.11,
-   "vex": 0.26,
-   "spot": 7297.49
-  },
-  {
-   "date": "2026-11-27",
-   "time": "12:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.15,
-   "vex": 0.34,
-   "spot": 7279.7
-  },
-  {
-   "date": "2026-11-27",
-   "time": "10:00",
-   "reading": "CAUTION",
-   "gex": 0.07,
-   "vex": 0.18,
-   "spot": 7216.96
   }
  ]
 }
