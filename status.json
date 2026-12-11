@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-11 16:10",
+ "updated_et": "2026-12-11 16:20",
  "today": "2026-12-11",
  "latest": {
   "date": "2026-12-11",
@@ -288,19 +288,8 @@
    ]
   }
  ],
- "zero_today": {
-  "date": "2026-12-11",
-  "mode": "puts only",
-  "B": null,
-  "A": -272.0,
-  "B_credit": null,
-  "A_credit": 2.01,
-  "B_sides": [],
-  "A_sides": [
-   "put"
-  ]
- },
- "next_noon": "2026-12-11 12:00:00-05:00",
+ "zero_today": null,
+ "next_noon": "2026-12-14 12:00:00-05:00",
  "past": [
   {
    "date": "2026-12-11",
