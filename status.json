@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-14 16:10",
+ "updated_et": "2026-12-14 16:20",
  "today": "2026-12-14",
  "latest": {
   "date": "2026-12-14",
@@ -313,19 +313,8 @@
    ]
   }
  ],
- "zero_today": {
-  "date": "2026-12-14",
-  "mode": "calls only",
-  "B": null,
-  "A": 222.0,
-  "B_credit": null,
-  "A_credit": 2.22,
-  "B_sides": [],
-  "A_sides": [
-   "call"
-  ]
- },
- "next_noon": "2026-12-14 12:00:00-05:00",
+ "zero_today": null,
+ "next_noon": "2026-12-15 12:00:00-05:00",
  "past": [
   {
    "date": "2026-12-14",
