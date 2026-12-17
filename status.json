@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-17 16:30",
+ "updated_et": "2026-12-17 17:11",
  "today": "2026-12-17",
  "latest": {
   "date": "2026-12-17",
@@ -209,6 +209,26 @@
    "A_sides": [
     "put",
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7330.0,
+     "long": 7280.0,
+     "credit": 1.89,
+     "settle": 7344.73,
+     "pnl": 189.0,
+     "close": 0.0
+    },
+    {
+     "side": "call",
+     "short": 7370.0,
+     "long": 7420.0,
+     "credit": 2.42,
+     "settle": 7344.73,
+     "pnl": 242.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -224,6 +244,26 @@
    "A_sides": [
     "put",
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7390.0,
+     "long": 7340.0,
+     "credit": 1.15,
+     "settle": 7404.2,
+     "pnl": 115.0,
+     "close": 0.0
+    },
+    {
+     "side": "call",
+     "short": 7420.0,
+     "long": 7470.0,
+     "credit": 1.6,
+     "settle": 7404.2,
+     "pnl": 160.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -240,6 +280,26 @@
    "A_sides": [
     "put",
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7405.0,
+     "long": 7355.0,
+     "credit": 1.4,
+     "settle": 7401.26,
+     "pnl": -234.0,
+     "close": 3.74
+    },
+    {
+     "side": "call",
+     "short": 7430.0,
+     "long": 7480.0,
+     "credit": 0.89,
+     "settle": 7401.26,
+     "pnl": 89.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -255,6 +315,26 @@
    "A_sides": [
     "put",
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7375.0,
+     "long": 7325.0,
+     "credit": 1.57,
+     "settle": 7405.98,
+     "pnl": 157.0,
+     "close": 0.0
+    },
+    {
+     "side": "call",
+     "short": 7405.0,
+     "long": 7455.0,
+     "credit": 2.02,
+     "settle": 7405.98,
+     "pnl": 104.0,
+     "close": 0.98
+    }
    ]
   },
   {
@@ -271,6 +351,26 @@
    "A_sides": [
     "put",
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7290.0,
+     "long": 7240.0,
+     "credit": 2.43,
+     "settle": 7297.07,
+     "pnl": 243.0,
+     "close": 0.0
+    },
+    {
+     "side": "call",
+     "short": 7325.0,
+     "long": 7375.0,
+     "credit": 1.74,
+     "settle": 7297.07,
+     "pnl": 174.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -286,6 +386,26 @@
    "A_sides": [
     "put",
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7190.0,
+     "long": 7140.0,
+     "credit": 2.1,
+     "settle": 7222.54,
+     "pnl": 210.0,
+     "close": 0.0
+    },
+    {
+     "side": "call",
+     "short": 7225.0,
+     "long": 7275.0,
+     "credit": 1.87,
+     "settle": 7222.54,
+     "pnl": 187.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -301,6 +421,26 @@
    "A_sides": [
     "put",
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7240.0,
+     "long": 7190.0,
+     "credit": 1.09,
+     "settle": 7257.08,
+     "pnl": 109.0,
+     "close": 0.0
+    },
+    {
+     "side": "call",
+     "short": 7265.0,
+     "long": 7315.0,
+     "credit": 1.9,
+     "settle": 7257.08,
+     "pnl": 190.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -313,6 +453,17 @@
    "B_sides": [],
    "A_sides": [
     "put"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7135.0,
+     "long": 7085.0,
+     "credit": 4.62,
+     "settle": 7258.07,
+     "pnl": 462.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -325,6 +476,17 @@
    "B_sides": [],
    "A_sides": [
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "call",
+     "short": 7110.0,
+     "long": 7160.0,
+     "credit": 3.12,
+     "settle": 7046.57,
+     "pnl": 312.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -337,6 +499,17 @@
    "B_sides": [],
    "A_sides": [
     "put"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7070.0,
+     "long": 7020.0,
+     "credit": 2.01,
+     "settle": 7066.17,
+     "pnl": -182.0,
+     "close": 3.83
+    }
    ]
   },
   {
@@ -349,6 +522,17 @@
    "B_sides": [],
    "A_sides": [
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "call",
+     "short": 7045.0,
+     "long": 7095.0,
+     "credit": 2.22,
+     "settle": 6984.58,
+     "pnl": 222.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -361,6 +545,17 @@
    "B_sides": [],
    "A_sides": [
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "call",
+     "short": 6965.0,
+     "long": 7015.0,
+     "credit": 3.67,
+     "settle": 6893.46,
+     "pnl": 367.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -373,6 +568,17 @@
    "B_sides": [],
    "A_sides": [
     "call"
+   ],
+   "A_legs": [
+    {
+     "side": "call",
+     "short": 7005.0,
+     "long": 7055.0,
+     "credit": 2.4,
+     "settle": 6974.08,
+     "pnl": 240.0,
+     "close": 0.0
+    }
    ]
   },
   {
@@ -385,6 +591,17 @@
    "B_sides": [],
    "A_sides": [
     "put"
+   ],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7155.0,
+     "long": 7105.0,
+     "credit": 1.9,
+     "settle": 7196.6,
+     "pnl": 190.0,
+     "close": 0.0
+    }
    ]
   }
  ],
