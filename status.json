@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-18 16:10",
+ "updated_et": "2026-12-18 16:20",
  "today": "2026-12-18",
  "latest": {
   "date": "2026-12-18",
@@ -728,47 +728,8 @@
    ]
   }
  ],
- "zero_today": {
-  "date": "2026-12-18",
-  "mode": "puts only",
-  "net": 65,
-  "B": null,
-  "A": 175.0,
-  "E": 192.0,
-  "B_credit": null,
-  "A_credit": 1.75,
-  "E_credit": 1.92,
-  "B_sides": [],
-  "A_sides": [
-   "put"
-  ],
-  "E_sides": [
-   "put"
-  ],
-  "A_legs": [
-   {
-    "side": "put",
-    "short": 7280.0,
-    "long": 7230.0,
-    "credit": 1.75,
-    "settle": 7301.33,
-    "pnl": 175.0,
-    "close": 0.0
-   }
-  ],
-  "E_legs": [
-   {
-    "side": "put",
-    "short": 7260.0,
-    "long": 7235.0,
-    "credit": 1.92,
-    "settle": 7301.33,
-    "pnl": 192.0,
-    "close": 0.0
-   }
-  ]
- },
- "next_noon": "2026-12-18 12:00:00-05:00",
+ "zero_today": null,
+ "next_noon": "2026-12-21 12:00:00-05:00",
  "past": [
   {
    "date": "2026-12-18",
