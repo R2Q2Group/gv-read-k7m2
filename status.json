@@ -1,14 +1,14 @@
 {
- "updated_et": "2026-12-17 17:15",
- "today": "2026-12-17",
+ "updated_et": "2026-12-18 10:03",
+ "today": "2026-12-18",
  "latest": {
-  "date": "2026-12-17",
-  "board_et": "15:50",
-  "spot": "7182.24",
-  "gex_dir": "0.25",
-  "vex_dir": "0.34",
-  "off_high": "-0.0303",
-  "reading": "PUTS-ONLY WEEK"
+  "date": "2026-12-18",
+  "board_et": "10:00",
+  "spot": "7212.63",
+  "gex_dir": "0.16",
+  "vex_dir": "0.25",
+  "off_high": "-0.0262",
+  "reading": "CAUTION"
  },
  "week_record": [
   {
@@ -122,11 +122,11 @@
    "vex": 0.59,
    "spot": 7063.62,
    "expiry": "2026-12-18",
-   "settle": null,
+   "settle": 7214.97,
    "put_line": 6735,
    "call_line": 7346,
-   "put": "pending",
-   "call": "pending"
+   "put": "held",
+   "call": "held"
   },
   {
    "date": "2026-12-11",
@@ -198,10 +198,13 @@
   {
    "date": "2026-11-30",
    "mode": "both",
+   "net": 10,
    "B": 629.0,
    "A": 431.0,
+   "E": null,
    "B_credit": 6.29,
    "A_credit": 4.31,
+   "E_credit": null,
    "B_sides": [
     "put",
     "call"
@@ -210,6 +213,7 @@
     "put",
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -229,15 +233,19 @@
      "pnl": 242.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-01",
    "mode": "puts only",
+   "net": 47,
    "B": 287.0,
    "A": 275.0,
+   "E": null,
    "B_credit": 2.87,
    "A_credit": 2.75,
+   "E_credit": null,
    "B_sides": [
     "put"
    ],
@@ -245,6 +253,7 @@
     "put",
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -264,15 +273,19 @@
      "pnl": 160.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-02",
    "mode": "both",
+   "net": -19,
    "B": 530.0,
    "A": -145.0,
+   "E": null,
    "B_credit": 5.3,
    "A_credit": 2.29,
+   "E_credit": null,
    "B_sides": [
     "put",
     "call"
@@ -281,6 +294,7 @@
     "put",
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -300,15 +314,19 @@
      "pnl": 89.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-03",
    "mode": "puts only",
+   "net": 60,
    "B": 282.0,
    "A": 261.0,
+   "E": null,
    "B_credit": 2.82,
    "A_credit": 3.59,
+   "E_credit": null,
    "B_sides": [
     "put"
    ],
@@ -316,6 +334,7 @@
     "put",
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -335,15 +354,19 @@
      "pnl": 104.0,
      "close": 0.98
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-04",
    "mode": "both",
+   "net": -16,
    "B": -90.0,
    "A": 417.0,
+   "E": null,
    "B_credit": 7.03,
    "A_credit": 4.17,
+   "E_credit": null,
    "B_sides": [
     "put",
     "call"
@@ -352,6 +375,7 @@
     "put",
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -371,15 +395,19 @@
      "pnl": 174.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-07",
    "mode": "calls only",
+   "net": -42,
    "B": 342.0,
    "A": 397.0,
+   "E": null,
    "B_credit": 3.42,
    "A_credit": 3.97,
+   "E_credit": null,
    "B_sides": [
     "call"
    ],
@@ -387,6 +415,7 @@
     "put",
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -406,15 +435,19 @@
      "pnl": 187.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-08",
    "mode": "calls only",
+   "net": -49,
    "B": 27.0,
    "A": 299.0,
+   "E": null,
    "B_credit": 2.35,
    "A_credit": 2.99,
+   "E_credit": null,
    "B_sides": [
     "call"
    ],
@@ -422,6 +455,7 @@
     "put",
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -441,19 +475,24 @@
      "pnl": 190.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-09",
    "mode": "puts only",
+   "net": 18,
    "B": null,
    "A": 462.0,
+   "E": null,
    "B_credit": null,
    "A_credit": 4.62,
+   "E_credit": null,
    "B_sides": [],
    "A_sides": [
     "put"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -464,19 +503,24 @@
      "pnl": 462.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-10",
    "mode": "calls only",
+   "net": -59,
    "B": null,
    "A": 312.0,
+   "E": null,
    "B_credit": null,
    "A_credit": 3.12,
+   "E_credit": null,
    "B_sides": [],
    "A_sides": [
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "call",
@@ -487,19 +531,24 @@
      "pnl": 312.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-11",
    "mode": "puts only",
+   "net": 38,
    "B": null,
    "A": -182.0,
+   "E": null,
    "B_credit": null,
    "A_credit": 2.01,
+   "E_credit": null,
    "B_sides": [],
    "A_sides": [
     "put"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -510,19 +559,24 @@
      "pnl": -182.0,
      "close": 3.83
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-14",
    "mode": "calls only",
+   "net": -47,
    "B": null,
    "A": 222.0,
+   "E": null,
    "B_credit": null,
    "A_credit": 2.22,
+   "E_credit": null,
    "B_sides": [],
    "A_sides": [
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "call",
@@ -533,19 +587,24 @@
      "pnl": 222.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-15",
    "mode": "calls only",
+   "net": -68,
    "B": null,
    "A": 367.0,
+   "E": null,
    "B_credit": null,
    "A_credit": 3.67,
+   "E_credit": null,
    "B_sides": [],
    "A_sides": [
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "call",
@@ -556,19 +615,24 @@
      "pnl": 367.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-16",
    "mode": "calls only",
+   "net": -6,
    "B": null,
    "A": 240.0,
+   "E": null,
    "B_credit": null,
    "A_credit": 2.4,
+   "E_credit": null,
    "B_sides": [],
    "A_sides": [
     "call"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "call",
@@ -579,19 +643,24 @@
      "pnl": 240.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   },
   {
    "date": "2026-12-17",
    "mode": "puts only",
+   "net": 76,
    "B": null,
    "A": 190.0,
+   "E": null,
    "B_credit": null,
    "A_credit": 1.9,
+   "E_credit": null,
    "B_sides": [],
    "A_sides": [
     "put"
    ],
+   "E_sides": [],
    "A_legs": [
     {
      "side": "put",
@@ -602,12 +671,21 @@
      "pnl": 190.0,
      "close": 0.0
     }
-   ]
+   ],
+   "E_legs": []
   }
  ],
  "zero_today": null,
  "next_noon": "2026-12-18 12:00:00-05:00",
  "past": [
+  {
+   "date": "2026-12-18",
+   "time": "10:00",
+   "reading": "CAUTION",
+   "gex": 0.16,
+   "vex": 0.25,
+   "spot": 7212.63
+  },
   {
    "date": "2026-12-17",
    "time": "15:50",
@@ -823,30 +901,6 @@
    "gex": 0.48,
    "vex": 0.44,
    "spot": 7243.87
-  },
-  {
-   "date": "2026-12-04",
-   "time": "15:50",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.21,
-   "vex": 0.37,
-   "spot": 7296.4
-  },
-  {
-   "date": "2026-12-04",
-   "time": "12:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.23,
-   "vex": 0.46,
-   "spot": 7335.31
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.27,
-   "vex": 0.4,
-   "spot": 7336.64
   }
  ]
 }
