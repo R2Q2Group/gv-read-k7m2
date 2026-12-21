@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-21 10:03",
+ "updated_et": "2026-12-21 10:15",
  "today": "2026-12-21",
  "latest": {
   "date": "2026-12-21",
@@ -135,11 +135,11 @@
    "vex": 0.57,
    "spot": 7075.99,
    "expiry": "2026-12-21",
-   "settle": 7326.03,
+   "settle": 7338.57,
    "put_line": 6780,
    "call_line": 7331,
    "put": "held",
-   "call": "held"
+   "call": "hit"
   },
   {
    "date": "2026-12-14",
