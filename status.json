@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 16:10",
+ "updated_et": "2026-12-22 16:20",
  "today": "2026-12-22",
  "latest": {
   "date": "2026-12-22",
@@ -810,35 +810,8 @@
    "E_legs": []
   }
  ],
- "zero_today": {
-  "date": "2026-12-22",
-  "mode": "calls only",
-  "net": -39,
-  "B": null,
-  "A": -187.0,
-  "E": null,
-  "B_credit": null,
-  "A_credit": 1.2,
-  "E_credit": null,
-  "B_sides": [],
-  "A_sides": [
-   "call"
-  ],
-  "E_sides": [],
-  "A_legs": [
-   {
-    "side": "call",
-    "short": 7315.0,
-    "long": 7365.0,
-    "credit": 1.2,
-    "settle": 7318.07,
-    "pnl": -187.0,
-    "close": 3.07
-   }
-  ],
-  "E_legs": []
- },
- "next_noon": "2026-12-22 12:00:00-05:00",
+ "zero_today": null,
+ "next_noon": "2026-12-23 12:00:00-05:00",
  "past": [
   {
    "date": "2026-12-22",
