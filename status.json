@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 16:30",
+ "updated_et": "2026-12-23 16:45",
  "today": "2026-12-23",
  "latest": {
   "date": "2026-12-23",
@@ -824,18 +824,30 @@
   },
   {
    "date": "2026-12-23",
-   "mode": "no trade",
-   "net": 0,
+   "mode": "puts only",
+   "net": 7,
    "B": null,
-   "A": null,
+   "A": 100.0,
    "E": null,
    "B_credit": null,
-   "A_credit": null,
+   "A_credit": 1.0,
    "E_credit": null,
    "B_sides": [],
-   "A_sides": [],
+   "A_sides": [
+    "put"
+   ],
    "E_sides": [],
-   "A_legs": [],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7350.0,
+     "long": 7300.0,
+     "credit": 1.0,
+     "settle": 7378.44,
+     "pnl": 100.0,
+     "close": 0.0
+    }
+   ],
    "E_legs": []
   }
  ],
