@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-23 16:10",
+ "updated_et": "2026-12-23 16:20",
  "today": "2026-12-23",
  "latest": {
   "date": "2026-12-23",
@@ -839,23 +839,8 @@
    "E_legs": []
   }
  ],
- "zero_today": {
-  "date": "2026-12-23",
-  "mode": "no trade",
-  "net": 0,
-  "B": null,
-  "A": null,
-  "E": null,
-  "B_credit": null,
-  "A_credit": null,
-  "E_credit": null,
-  "B_sides": [],
-  "A_sides": [],
-  "E_sides": [],
-  "A_legs": [],
-  "E_legs": []
- },
- "next_noon": "2026-12-23 12:00:00-05:00",
+ "zero_today": null,
+ "next_noon": "2026-12-24 12:00:00-05:00",
  "past": [
   {
    "date": "2026-12-23",
