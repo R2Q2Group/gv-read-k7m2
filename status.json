@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 16:30",
+ "updated_et": "2026-12-28 17:50",
  "today": "2026-12-28",
  "latest": {
   "date": "2026-12-28",
@@ -933,44 +933,12 @@
    "spot": 7412.37
   },
   {
-   "date": "2026-12-28",
-   "time": "12:00",
-   "reading": "POINTS DOWN",
-   "gex": -0.6,
-   "vex": -0.52,
-   "spot": 7408.02
-  },
-  {
-   "date": "2026-12-28",
-   "time": "10:00",
-   "reading": "POINTS DOWN",
-   "gex": -0.42,
-   "vex": -0.55,
-   "spot": 7390.96
-  },
-  {
    "date": "2026-12-24",
    "time": "15:50",
    "reading": "POINTS DOWN",
    "gex": -0.36,
    "vex": -0.4,
    "spot": 7430.93
-  },
-  {
-   "date": "2026-12-24",
-   "time": "12:00",
-   "reading": "POINTS DOWN",
-   "gex": -0.36,
-   "vex": -0.41,
-   "spot": 7430.22
-  },
-  {
-   "date": "2026-12-24",
-   "time": "10:00",
-   "reading": "POINTS DOWN",
-   "gex": -0.38,
-   "vex": -0.39,
-   "spot": 7420.87
   },
   {
    "date": "2026-12-23",
@@ -981,44 +949,12 @@
    "spot": 7369.08
   },
   {
-   "date": "2026-12-23",
-   "time": "12:00",
-   "reading": "POINTS DOWN",
-   "gex": -0.31,
-   "vex": -0.27,
-   "spot": 7331.32
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:00",
-   "reading": "NORMAL",
-   "gex": -0.28,
-   "vex": -0.25,
-   "spot": 7343.19
-  },
-  {
    "date": "2026-12-22",
    "time": "15:50",
    "reading": "NORMAL",
    "gex": -0.2,
    "vex": -0.23,
    "spot": 7311.67
-  },
-  {
-   "date": "2026-12-22",
-   "time": "12:00",
-   "reading": "NORMAL",
-   "gex": -0.12,
-   "vex": -0.21,
-   "spot": 7298.26
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:00",
-   "reading": "NORMAL",
-   "gex": 0.05,
-   "vex": 0.01,
-   "spot": 7303.03
   },
   {
    "date": "2026-12-21",
@@ -1029,44 +965,12 @@
    "spot": 7344.66
   },
   {
-   "date": "2026-12-21",
-   "time": "12:00",
-   "reading": "NORMAL",
-   "gex": 0.06,
-   "vex": 0.0,
-   "spot": 7325.94
-  },
-  {
-   "date": "2026-12-21",
-   "time": "10:00",
-   "reading": "NORMAL",
-   "gex": 0.11,
-   "vex": 0.07,
-   "spot": 7327.69
-  },
-  {
    "date": "2026-12-18",
    "time": "15:50",
    "reading": "NORMAL",
    "gex": 0.13,
    "vex": 0.07,
    "spot": 7296.88
-  },
-  {
-   "date": "2026-12-18",
-   "time": "12:00",
-   "reading": "NORMAL",
-   "gex": 0.01,
-   "vex": 0.01,
-   "spot": 7306.92
-  },
-  {
-   "date": "2026-12-18",
-   "time": "10:00",
-   "reading": "CAUTION",
-   "gex": 0.16,
-   "vex": 0.25,
-   "spot": 7212.63
   },
   {
    "date": "2026-12-17",
@@ -1077,44 +981,12 @@
    "spot": 7182.24
   },
   {
-   "date": "2026-12-17",
-   "time": "12:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.26,
-   "vex": 0.39,
-   "spot": 7165.54
-  },
-  {
-   "date": "2026-12-17",
-   "time": "10:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.39,
-   "vex": 0.62,
-   "spot": 7116.97
-  },
-  {
    "date": "2026-12-16",
    "time": "15:50",
    "reading": "PUTS-ONLY WEEK",
    "gex": 0.34,
    "vex": 0.57,
    "spot": 6973.54
-  },
-  {
-   "date": "2026-12-16",
-   "time": "12:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.39,
-   "vex": 0.73,
-   "spot": 6930.57
-  },
-  {
-   "date": "2026-12-16",
-   "time": "10:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.58,
-   "vex": 0.75,
-   "spot": 6899.75
   },
   {
    "date": "2026-12-15",
@@ -1125,44 +997,12 @@
    "spot": 6923.3
   },
   {
-   "date": "2026-12-15",
-   "time": "12:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.41,
-   "vex": 0.71,
-   "spot": 6955.28
-  },
-  {
-   "date": "2026-12-15",
-   "time": "10:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.42,
-   "vex": 0.69,
-   "spot": 6984.62
-  },
-  {
    "date": "2026-12-14",
    "time": "15:50",
    "reading": "PUTS-ONLY WEEK",
    "gex": 0.4,
    "vex": 0.66,
    "spot": 7011.32
-  },
-  {
-   "date": "2026-12-14",
-   "time": "12:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.51,
-   "vex": 0.66,
-   "spot": 7043.32
-  },
-  {
-   "date": "2026-12-14",
-   "time": "10:00",
-   "reading": "PUTS-ONLY WEEK",
-   "gex": 0.49,
-   "vex": 0.65,
-   "spot": 7102.15
   }
  ]
 }
