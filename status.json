@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-28 12:08",
+ "updated_et": "2026-12-28 14:30",
  "today": "2026-12-28",
  "latest": {
   "date": "2026-12-28",
@@ -200,7 +200,7 @@
    "vex": 0.07,
    "spot": 7296.88,
    "expiry": "2026-12-28",
-   "settle": 7404.87,
+   "settle": 7418.85,
    "put_line": 7074,
    "call_line": 7488,
    "put": "held",
@@ -887,12 +887,24 @@
    "A": null,
    "E": null,
    "B_credit": null,
-   "A_credit": null,
+   "A_credit": 0.84,
    "E_credit": null,
    "B_sides": [],
-   "A_sides": [],
+   "A_sides": [
+    "put"
+   ],
    "E_sides": [],
-   "A_legs": [],
+   "A_legs": [
+    {
+     "side": "put",
+     "short": 7410.0,
+     "long": 7360.0,
+     "credit": 0.84,
+     "settle": null,
+     "pnl": null,
+     "close": null
+    }
+   ],
    "E_legs": []
   }
  ],
@@ -904,12 +916,24 @@
   "A": null,
   "E": null,
   "B_credit": null,
-  "A_credit": null,
+  "A_credit": 0.84,
   "E_credit": null,
   "B_sides": [],
-  "A_sides": [],
+  "A_sides": [
+   "put"
+  ],
   "E_sides": [],
-  "A_legs": [],
+  "A_legs": [
+   {
+    "side": "put",
+    "short": 7410.0,
+    "long": 7360.0,
+    "credit": 0.84,
+    "settle": null,
+    "pnl": null,
+    "close": null
+   }
+  ],
   "E_legs": []
  },
  "next_noon": "2026-12-28 12:00:00-05:00",
