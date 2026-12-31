@@ -1,13 +1,13 @@
 {
- "updated_et": "2026-12-30 16:30",
- "today": "2026-12-30",
+ "updated_et": "2026-12-31 10:03",
+ "today": "2026-12-31",
  "latest": {
-  "date": "2026-12-30",
-  "board_et": "15:50",
-  "spot": "7334.6",
-  "gex_dir": "-0.29",
-  "vex_dir": "-0.33",
-  "off_high": "-0.013",
+  "date": "2026-12-31",
+  "board_et": "10:00",
+  "spot": "7304.28",
+  "gex_dir": "-0.24",
+  "vex_dir": "-0.35",
+  "off_high": "-0.017",
   "reading": "POINTS DOWN"
  },
  "week_record": [
@@ -239,11 +239,11 @@
    "vex": -0.33,
    "spot": 7369.08,
    "expiry": "2026-12-31",
-   "settle": null,
+   "settle": 7300.03,
    "put_line": 7163,
    "call_line": 7547,
-   "put": "pending",
-   "call": "pending"
+   "put": "held",
+   "call": "held"
   },
   {
    "date": "2026-12-24",
@@ -992,34 +992,7 @@
   }
  ],
  "zero_today": null,
- "zero_last": {
-  "date": "2026-12-30",
-  "mode": "calls only",
-  "net": -75,
-  "B": null,
-  "A": -939.0,
-  "E": null,
-  "B_credit": null,
-  "A_credit": 2.05,
-  "E_credit": null,
-  "B_sides": [],
-  "A_sides": [
-   "call"
-  ],
-  "E_sides": [],
-  "A_legs": [
-   {
-    "side": "call",
-    "short": 7320.0,
-    "long": 7370.0,
-    "credit": 2.05,
-    "settle": 7331.44,
-    "pnl": -939.0,
-    "close": 11.44
-   }
-  ],
-  "E_legs": []
- },
+ "zero_last": null,
  "next_noon": "2026-12-31 12:00:00-05:00",
  "past": [
   {
