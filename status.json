@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-31 16:10",
+ "updated_et": "2026-12-31 16:20",
  "today": "2026-12-31",
  "latest": {
   "date": "2026-12-31",
@@ -1032,7 +1032,8 @@
    "E_legs": []
   }
  ],
- "zero_today": {
+ "zero_today": null,
+ "zero_last": {
   "date": "2026-12-31",
   "mode": "calls only",
   "net": -122,
@@ -1060,8 +1061,7 @@
   ],
   "E_legs": []
  },
- "zero_last": null,
- "next_noon": "2026-12-31 12:00:00-05:00",
+ "next_noon": "2027-01-04 12:00:00-05:00",
  "past": [
   {
    "date": "2026-12-31",
